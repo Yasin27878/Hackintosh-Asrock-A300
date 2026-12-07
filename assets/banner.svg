@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480">
+  <defs>
+    <!-- Sequoia Twilight Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="45%" stop-color="#0D192B"/>
+      <stop offset="78%" stop-color="#0E2430"/>
+      <stop offset="100%" stop-color="#0A151D"/>
+    </linearGradient>
+
+    <!-- Warm Sequoia Sunset / Canopy Glows -->
+    <radialGradient id="glowCyan" cx="76%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="22%" cy="78%" r="40%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="84%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- DeskMini Chassis Gradients -->
+    <linearGradient id="chassisFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A313D"/>
+      <stop offset="50%" stop-color="#1B2029"/>
+      <stop offset="100%" stop-color="#12161D"/>
+    </linearGradient>
+    <linearGradient id="chassisSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F2530"/>
+      <stop offset="100%" stop-color="#0E1218"/>
+    </linearGradient>
+    <linearGradient id="chassisTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#333B4A"/>
+      <stop offset="100%" stop-color="#1E242E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="badgeGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="floorReflect" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Pattern -->
+    <pattern id="gridDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.12"/>
+    </pattern>
+
+    <!-- Soft Shadow -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="ledGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1280" height="480" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background Layers -->
+    <rect width="1280" height="480" fill="url(#bgGrad)"/>
+    <rect width="1280" height="480" fill="url(#gridDots)"/>
+    <rect width="1280" height="480" fill="url(#glowCyan)"/>
+    <rect width="1280" height="480" fill="url(#glowAmber)"/>
+    <rect width="1280" height="480" fill="url(#glowRed)"/>
+
+    <!-- Abstract Sequoia Canopy Curves -->
+    <path d="M 0 390 Q 320 330 680 395 T 1280 355 L 1280 480 L 0 480 Z" fill="#060A11" fill-opacity="0.55"/>
+    <path d="M 0 420 Q 420 375 840 420 T 1280 395 L 1280 480 L 0 480 Z" fill="#04070D" fill-opacity="0.72"/>
+
+    <!-- Top Subtle Border Accent -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#accentLine)" opacity="0.85"/>
+
+    <!-- Left Content Block -->
+    <g transform="translate(76, 86)">
+      <!-- Eyebrow Tag -->
+      <rect x="0" y="0" width="246" height="32" rx="16" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4.5" fill="#2DD4BF" filter="url(#ledGlow)"/>
+      <text x="32" y="21" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#BAE6FD">HACKINTOSH · OPENCORE 1.0.9</text>
+
+      <!-- Main Title -->
+      <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">ASRock DeskMini A300</text>
+
+      <!-- Subtitle -->
+      <text x="2" y="148" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">
+        macOS Sequoia <tspan fill="#38BDF8" font-weight="600">15.8.3</tspan> · AMD Ryzen 5 PRO 4650G · NootedRed
+      </text>
+
+      <!-- Divider Line -->
+      <rect x="0" y="176" width="140" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+      <!-- Feature Pills Row 1 -->
+      <g transform="translate(0, 206)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+        <!-- Pill 1 -->
+        <rect x="0" y="0" width="176" height="38" rx="10" fill="url(#badgeGlass)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <circle cx="20" cy="19" r="4" fill="#EF4444"/>
+        <text x="34" y="24" fill="#E2E8F0">Ryzen 5 PRO 4650G</text>
+
+        <!-- Pill 2 -->
+        <rect x="190" y="0" width="198" height="38" rx="10" fill="url(#badgeGlass)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <circle cx="210" cy="19" r="4" fill="#2DD4BF"/>
+        <text x="224" y="24" fill="#E2E8F0">Vega 7 · Metal 3 (4GB)</text>
+
+        <!-- Pill 3 -->
+        <rect x="402" y="0" width="146" height="38" rx="10" fill="url(#badgeGlass)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <circle cx="422" cy="19" r="4" fill="#38BDF8"/>
+        <text x="436" y="24" fill="#E2E8F0">SMBIOS MacPro7,1</text>
+      </g>
+
+      <!-- Feature Pills Row 2 -->
+      <g transform="translate(0, 256)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1">
+        <rect x="0" y="0" width="164" height="34" rx="9" fill="#0F172A" fill-opacity="0.65" stroke="#334155"/>
+        <text x="16" y="22">⚡ 2K HDMI + Audio</text>
+
+        <rect x="176" y="0" width="184" height="34" rx="9" fill="#0F172A" fill-opacity="0.65" stroke="#334155"/>
+        <text x="192" y="22">📶 Intel Wi-Fi &amp; BT</text>
+
+        <rect x="372" y="0" width="176" height="34" rx="9" fill="#0F172A" fill-opacity="0.65" stroke="#334155"/>
+        <text x="388" y="22">🔌 USBMap + DualBoot</text>
+      </g>
+    </g>
+
+    <!-- Right Visual: DeskMini A300 3D Isometric Vector + Floating macOS Card -->
+    <g transform="translate(860, 74)">
+      <!-- Floating macOS Sequoia Mini Status Card behind chassis -->
+      <g transform="translate(95, 10)" filter="url(#dropShadow)">
+        <rect x="0" y="0" width="248" height="156" rx="16" fill="#0F172A" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+        <!-- macOS Window Dots -->
+        <circle cx="20" cy="20" r="5" fill="#EF4444"/>
+        <circle cx="36" cy="20" r="5" fill="#F59E0B"/>
+        <circle cx="52" cy="20" r="5" fill="#22C55E"/>
+        <text x="72" y="24" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', Menlo, monospace" font-size="11" fill="#94A3B8">About This Mac</text>
+        <line x1="14" y1="36" x2="234" y2="36" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+        <text x="18" y="60" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">macOS Sequoia</text>
+        <text x="18" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', Menlo, monospace" font-size="11" fill="#38BDF8">Version 15.8.3 (24H241)</text>
+
+        <text x="18" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">Chip</text>
+        <text x="76" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Ryzen 5 PRO 4650G</text>
+
+        <text x="18" y="121" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">Graphics</text>
+        <text x="76" y="121" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" font-weight="600" fill="#2DD4BF">RX Renoir 4 GB</text>
+
+        <text x="18" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">Memory</text>
+        <text x="76" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">24 GB DDR4-3200</text>
+      </g>
+
+      <!-- ASRock DeskMini A300 Compact STX Mini-PC Tower -->
+      <g transform="translate(12, 82)" filter="url(#dropShadow)">
+        <!-- Floor glow -->
+        <ellipse cx="105" cy="264" rx="110" ry="18" fill="url(#floorReflect)"/>
+
+        <!-- Top Face -->
+        <polygon points="36,16 146,16 206,46 96,46" fill="url(#chassisTop)" stroke="#475569" stroke-width="1"/>
+        <!-- Top Vent Grill -->
+        <g stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" opacity="0.7">
+          <line x1="78" y1="24" x2="148" y2="24"/>
+          <line x1="88" y1="30" x2="158" y2="30"/>
+          <line x1="98" y1="36" x2="168" y2="36"/>
+        </g>
+
+        <!-- Right Side Panel (with honeycomb/mesh vent accent) -->
+        <polygon points="146,16 206,46 206,248 146,248" fill="url(#chassisSide)" stroke="#334155" stroke-width="1"/>
+        <!-- Side Cooling Vent -->
+        <rect x="158" y="72" width="36" height="128" rx="4" fill="#090D14" stroke="#1E293B" stroke-width="1"/>
+        <g stroke="#1E293B" stroke-width="1.5">
+          <line x1="163" y1="84" x2="189" y2="84"/>
+          <line x1="163" y1="94" x2="189" y2="94"/>
+          <line x1="163" y1="104" x2="189" y2="104"/>
+          <line x1="163" y1="114" x2="189" y2="114"/>
+          <line x1="163" y1="124" x2="189" y2="124"/>
+          <line x1="163" y1="134" x2="189" y2="134"/>
+          <line x1="163" y1="144" x2="189" y2="144"/>
+          <line x1="163" y1="154" x2="189" y2="154"/>
+          <line x1="163" y1="164" x2="189" y2="164"/>
+          <line x1="163" y1="174" x2="189" y2="174"/>
+          <line x1="163" y1="184" x2="189" y2="184"/>
+        </g>
+
+        <!-- Front Panel -->
+        <rect x="36" y="46" width="110" height="202" rx="6" fill="url(#chassisFront)" stroke="#475569" stroke-width="1.2"/>
+        <!-- Brushed Inner Bezel -->
+        <rect x="44" y="54" width="94" height="186" rx="4" fill="#161B22" stroke="#334155" stroke-opacity="0.6" stroke-width="1"/>
+
+        <!-- Power Button + Blue/Cyan LED -->
+        <circle cx="91" cy="84" r="11" fill="#0F172A" stroke="#475569" stroke-width="1.4"/>
+        <circle cx="91" cy="84" r="4.5" fill="#38BDF8" filter="url(#ledGlow)"/>
+
+        <!-- Subtle HDD LED -->
+        <circle cx="91" cy="106" r="2.2" fill="#F59E0B" opacity="0.85"/>
+
+        <!-- Front I/O Ports (DeskMini A300 iconic layout: 3.5mm Mic/Headphone + USB-A + USB-C) -->
+        <circle cx="78" cy="144" r="4.5" fill="#090D14" stroke="#64748B" stroke-width="1"/>
+        <circle cx="104" cy="144" r="4.5" fill="#090D14" stroke="#64748B" stroke-width="1"/>
+        <!-- USB 3.1 Type-A -->
+        <rect x="76" y="162" width="30" height="10" rx="2" fill="#090D14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+        <rect x="79" y="165" width="24" height="3" rx="1" fill="#0284C7"/>
+        <!-- USB Type-C -->
+        <rect x="81" y="182" width="20" height="7" rx="3.5" fill="#090D14" stroke="#94A3B8" stroke-width="1"/>
+
+        <!-- ASRock DeskMini Subtle Branding -->
+        <text x="91" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#64748B">DESKMINI</text>
+        <text x="91" y="232" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', monospace" font-size="8.5" font-weight="600" letter-spacing="1.5" fill="#38BDF8" opacity="0.85">A300</text>
+      </g>
+    </g>
+
+    <!-- Outer Frame Border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="478.5" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
+  </g>
+</svg>

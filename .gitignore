@@ -1,0 +1,8 @@
+.DS_Store
+._*
+*.bak
+*.bak*
+opencore-*.txt
+.Spotlight-V100
+.Trashes
+Thumbs.db
