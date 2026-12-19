@@ -24,7 +24,7 @@
 
     <!-- Header -->
     <text x="48" y="54" font-size="24" font-weight="800" fill="#F8FAFC">Hardware &amp; Driver Overview</text>
-    <text x="48" y="80" font-size="14" fill="#94A3B8">ASRock DeskMini A300 (A300M-STX) · OpenCore 1.0.9 · macOS Sequoia 15.8.3 (24H241)</text>
+    <text x="48" y="80" font-size="14" fill="#94A3B8">ASRock DeskMini A300 (A300M-STX) · OpenCore 1.0.9 · macOS Tahoe 26.7.4 (25G429)</text>
 
     <!-- Status Pill Top Right -->
     <rect x="1034" y="34" width="198" height="36" rx="18" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.4"/>
@@ -40,8 +40,8 @@
       <text x="74" y="37" font-size="16" font-weight="700" fill="#F8FAFC">AMD Ryzen 5 PRO 4650G</text>
       <text x="74" y="56" font-size="12.5" fill="#94A3B8">6 Cores / 12 Threads · 3.7 GHz · Zen 2 Renoir</text>
       <line x1="20" y1="76" x2="356" y2="76" stroke="#334155" stroke-opacity="0.6"/>
-      <text x="20" y="102" font-size="12.5" fill="#CBD5E1">• AMD Vanilla Kernel Patches (32 Enabled)</text>
-      <text x="20" y="124" font-size="12.5" fill="#CBD5E1">• AppleMCEReporterDisabler v1.2</text>
+      <text x="20" y="102" font-size="12.5" fill="#CBD5E1">• AMD Vanilla + Masked TSC Patches</text>
+      <text x="20" y="124" font-size="12.5" fill="#CBD5E1">• ForgedInvariant v1.5.0 · MCE Disabler</text>
       <text x="20" y="146" font-size="12.5" fill="#CBD5E1">• RestrictEvents v1.1.7 · SMBIOS MacPro7,1</text>
     </g>
 
@@ -80,9 +80,9 @@
       <text x="74" y="37" font-size="16" font-weight="700" fill="#F8FAFC">Intel Wi-Fi / BT &amp; RTL8111H</text>
       <text x="74" y="56" font-size="12.5" fill="#94A3B8">8086:3165 AC Wi-Fi · 10ec:8168 GbE LAN</text>
       <line x1="20" y1="76" x2="356" y2="76" stroke="#334155" stroke-opacity="0.6"/>
-      <text x="20" y="102" font-size="12.5" fill="#CBD5E1">• AirportItlwm v2.4.0 (+ itlwm fallback)</text>
-      <text x="20" y="124" font-size="12.5" fill="#CBD5E1">• IntelBTFirmware + BTPatcher + BlueToolFixup</text>
-      <text x="20" y="146" font-size="12.5" fill="#CBD5E1">• RealtekRTL8111 v2.4.2 · en0 built-in</text>
+      <text x="20" y="102" font-size="12.5" fill="#CBD5E1">• AirportItlwm v2.4.0 (Sequoia + Tahoe)</text>
+      <text x="20" y="124" font-size="12.5" fill="#CBD5E1">• IntelBT v2.5.4 + BlueToolFixup v2.7.6</text>
+      <text x="20" y="146" font-size="12.5" fill="#CBD5E1">• RealtekRTL8111 v3.0.4 · en0 built-in</text>
     </g>
 
     <!-- Card 5: Audio & USB -->
@@ -93,7 +93,7 @@
       <text x="74" y="37" font-size="16" font-weight="700" fill="#F8FAFC">Audio ALC233 &amp; Custom USB</text>
       <text x="74" y="56" font-size="12.5" fill="#94A3B8">HDMI Audio 1002:1637 · layout-id = 3</text>
       <line x1="20" y1="76" x2="356" y2="76" stroke="#334155" stroke-opacity="0.6"/>
-      <text x="20" y="102" font-size="12.5" fill="#CBD5E1">• AppleALC.kext v1.9.9 (Onboard + HDMI)</text>
+      <text x="20" y="102" font-size="12.5" fill="#CBD5E1">• AppleALC v1.9.9 (HDMI / Sequoia 3.5mm)</text>
       <text x="20" y="124" font-size="12.5" fill="#CBD5E1">• USBToolBox v1.2.0 + Custom UTBMap v1.1</text>
       <text x="20" y="146" font-size="12.5" fill="#CBD5E1">• SSDT-USB-Reset + SSDT-USBX Power Fix</text>
     </g>

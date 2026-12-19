@@ -213,6 +213,24 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>BundlePath</key>
+				<string>ForgedInvariant.kext</string>
+				<key>Comment</key>
+				<string>TSC sync for AMD (ForgedInvariant 1.5.0)</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/ForgedInvariant</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>BundlePath</key>
 				<string>NootedRed.kext</string>
 				<key>Comment</key>
 				<string>AMD Renoir APU Graphics Acceleration (NootedRed)</string>
@@ -449,7 +467,25 @@
 				<key>BundlePath</key>
 				<string>AirportItlwm.kext</string>
 				<key>Comment</key>
-				<string>AirportItlwm 2.4.0 (Sequoia native WiFi)</string>
+				<string>AirportItlwm 2.4.0 (Sequoia native WiFi, Darwin 24.x)</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/AirportItlwm</string>
+				<key>MaxKernel</key>
+				<string>24.99.99</string>
+				<key>MinKernel</key>
+				<string>24.0.0</string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>BundlePath</key>
+				<string>AirportItlwm-Tahoe.kext</string>
+				<key>Comment</key>
+				<string>AirportItlwm 2.4.0 by laobamac (Tahoe native WiFi, Darwin 25.x)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
@@ -457,7 +493,7 @@
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>
-				<string>24.0.0</string>
+				<string>25.0.0</string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -1523,7 +1559,7 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>Base</key>
-				<string></string>
+				<string>_tsc_init</string>
 				<key>Comment</key>
 				<string>Force TSC granularity 37 (AMD fallback path, MSR 0xCE)</string>
 				<key>Count</key>
@@ -1532,14 +1568,15 @@
 				<true/>
 				<key>Find</key>
 				<data>
-				D7bEiQVRFpwA
+				D7bEiQUAAAAA
 				</data>
 				<key>Identifier</key>
 				<string>kernel</string>
 				<key>Limit</key>
-				<integer>0</integer>
+				<integer>1024</integer>
 				<key>Mask</key>
 				<data>
+				//////8AAAAA
 				</data>
 				<key>MaxKernel</key>
 				<string></string>
@@ -1676,14 +1713,15 @@
 				<true/>
 				<key>Find</key>
 				<data>
-				6KMDAABJicM=
+				6AAAAABJicM=
 				</data>
 				<key>Identifier</key>
 				<string>kernel</string>
 				<key>Limit</key>
-				<integer>0</integer>
+				<integer>1024</integer>
 				<key>Mask</key>
 				<data>
+				/wAA//////8=
 				</data>
 				<key>MaxKernel</key>
 				<string></string>
@@ -1887,7 +1925,7 @@
 			<key>SysReport</key>
 			<false/>
 			<key>Target</key>
-			<integer>67</integer>
+			<integer>65</integer>
 		</dict>
 		<key>Entries</key>
 		<array/>
@@ -1969,7 +2007,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>debug=0x100 keepsyms=1 -NRedDPDelay -NRedDisplayFix</string>
+				<string>debug=0x100 keepsyms=1 -NRedDPDelay -NRedDisplayFix -ibtcompatbeta</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==

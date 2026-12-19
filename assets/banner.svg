@@ -101,7 +101,7 @@
 
       <!-- Subtitle -->
       <text x="2" y="148" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">
-        macOS Sequoia <tspan fill="#38BDF8" font-weight="600">15.8.3</tspan> · AMD Ryzen 5 PRO 4650G · NootedRed
+        macOS Tahoe <tspan fill="#38BDF8" font-weight="600">26.7.4</tspan> · AMD Ryzen 5 PRO 4650G · NootedRed
       </text>
 
       <!-- Divider Line -->
@@ -150,8 +150,8 @@
         <text x="72" y="24" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', Menlo, monospace" font-size="11" fill="#94A3B8">About This Mac</text>
         <line x1="14" y1="36" x2="234" y2="36" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
-        <text x="18" y="60" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">macOS Sequoia</text>
-        <text x="18" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', Menlo, monospace" font-size="11" fill="#38BDF8">Version 15.8.3 (24H241)</text>
+        <text x="18" y="60" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">macOS Tahoe</text>
+        <text x="18" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Mono', Menlo, monospace" font-size="11" fill="#38BDF8">Version 26.7.4 (25G429)</text>
 
         <text x="18" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">Chip</text>
         <text x="76" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Ryzen 5 PRO 4650G</text>
