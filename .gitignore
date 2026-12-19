@@ -6,3 +6,4 @@ opencore-*.txt
 .Spotlight-V100
 .Trashes
 Thumbs.db
+dist/

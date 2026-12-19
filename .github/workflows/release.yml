@@ -1,0 +1,50 @@
+name: Package & Attach EFI Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to package and attach EFI archive to (e.g. v26.7.4)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  package-efi:
+    name: Build & Upload EFI ZIP
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve release tag
+        id: meta
+        env:
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          TAG="${EVENT_TAG:-$INPUT_TAG}"
+          if [ -z "$TAG" ]; then
+            echo "ERROR: Could not resolve release tag."
+            exit 1
+          fi
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository at release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.meta.outputs.tag }}
+
+      - name: Package clean EFI archive
+        run: |
+          chmod +x scripts/package-efi.sh
+          ./scripts/package-efi.sh "${{ steps.meta.outputs.tag }}"
+          ls -lh dist/
+          cat dist/*.sha256
+
+      - name: Upload EFI archive and checksum to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "${{ steps.meta.outputs.tag }}" dist/*.zip dist/*.sha256 --clobber

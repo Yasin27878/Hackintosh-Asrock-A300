@@ -22,7 +22,7 @@
 本仓库分享了一套已在 **ASRock DeskMini A300** 准系统上长期稳定日常使用的 **OpenCore 1.0.9** 黑苹果引导配置（EFI），基于 **AMD Ryzen 5 PRO 4650G (Renoir)** 处理器与 **NootedRed** 核显驱动，实测完美运行 **macOS Tahoe 26.7.4 (25G429)**，同时向下兼容 **macOS Sequoia 15.8.3 (24H241)**，支持 2K 显示输出、Metal 3 图形加速、HDMI 音频、千兆有线、Intel 原生 Wi-Fi（按内核版本双驱自动隔离）、蓝牙及单盘 Windows + macOS 双系统引导。
 
 > [!IMPORTANT]
-> 本仓库为公开仓库，[`EFI/OC/config.plist`](EFI/OC/config.plist) 中的三码（`MLB`、`SystemSerialNumber`、`SystemUUID`、`ROM`）均已做**脱敏占位处理**。下载使用前请务必参考下方「[使用前必看：生成三码](#️-使用前必看生成自己的三码)」重新生成属于你自己的三码！
+> 本仓库为公开仓库，[`EFI/OC/config.plist`](EFI/OC/config.plist) 中的三码（`MLB`、`SystemSerialNumber`、`SystemUUID`、`ROM`）均已做**脱敏占位处理**。下载使用前请务必参考下方「[使用前必看：获取 EFI 与生成三码](#️-使用前必看获取-efi-与生成三码)」重新生成属于你自己的三码！
 
 ---
 
@@ -155,7 +155,9 @@ flowchart LR
 
 ---
 
-## 🛠️ 使用前必看：生成自己的三码
+## 🛠️ 使用前必看：获取 EFI 与生成三码
+
+推荐直接从本仓库的 [Releases](../../releases) 页面下载最新打包好的 `ASRock-DeskMini-A300-OC1.0.9-EFI-*.zip`（解压后即完整的 `EFI/` 目录，可直接复制到 ESP 分区根目录）；如需本地手动打包，运行 `./scripts/package-efi.sh [版本号]` 即可在 `dist/` 生成压缩包与 SHA-256 校验文件。
 
 为了保护隐私并避免 iCloud / App Store 账号风险，本仓库已清除原始三码。请按以下步骤填入你自己的三码后再使用：
 
